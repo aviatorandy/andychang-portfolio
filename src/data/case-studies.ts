@@ -168,6 +168,22 @@ export const caseStudies: CaseStudy[] = [
     externalLabel: "View live prototype",
     image: "/images/portfolio/irving-platform.webp",
   },
+  {
+    slug: "shopify-ai-support-operations",
+    company: "Consulting Engagement",
+    title: "AI Support Operations Audit",
+    role: "AI & Business Operations Consultant",
+    description:
+      "Audited and improved an AI support agent (Gorgias) for a Shopify merchant — fixing shipping accuracy, cutting unnecessary escalations, and separating measured results from projections",
+    metrics: [
+      "Shipping accuracy 20% → 90%",
+      "Handovers down 31%",
+      "36% of tickets identified as noise",
+      "25-min window tested before build",
+    ],
+    metricsLabel: "Results",
+    image: "/images/portfolio/omnicell.png",
+  },
 ];
 
 export function getCaseStudyBySlug(slug: string): CaseStudy | undefined {

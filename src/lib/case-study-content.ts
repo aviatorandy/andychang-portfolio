@@ -10,6 +10,7 @@ import sahara from "@/content/case-studies/sahara-cloud-co-founder-cpo.json";
 import yext from "@/content/case-studies/yext-platform-automation.json";
 import betnowly from "@/content/case-studies/betnowly-social-betting.json";
 import irvingPlatform from "@/content/case-studies/irving-city-attorney-platform.json";
+import shopifyAiSupport from "@/content/case-studies/shopify-ai-support-operations.json";
 
 const contentBySlug: Record<string, CaseStudyContent> = {
   "omnicell-audit-platform": omnicellAudit as CaseStudyContent,
@@ -22,6 +23,7 @@ const contentBySlug: Record<string, CaseStudyContent> = {
   "review-intelligence-pipeline": reviewPipeline as CaseStudyContent,
   "betnowly-social-betting": betnowly as CaseStudyContent,
   "irving-city-attorney-platform": irvingPlatform as CaseStudyContent,
+  "shopify-ai-support-operations": shopifyAiSupport as CaseStudyContent,
 };
 
 export function getCaseStudyContent(slug: string): CaseStudyContent | undefined {

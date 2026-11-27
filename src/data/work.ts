@@ -147,6 +147,14 @@ export const workGroups: WorkGroup[] = [
         metrics: ["2,000+ AI-assisted cases", "~$220K annual savings"],
       },
       {
+        slug: "shopify-ai-support-operations",
+        href: "/work/shopify-ai-support-operations",
+        title: "AI Support Operations Audit — Shopify Merchant",
+        description:
+          "Audited and improved a Gorgias AI agent for a Shopify merchant — built eval sets from real tickets, fixed shipping accuracy, cut unnecessary escalations, and tested a key assumption before building.",
+        metrics: ["Shipping accuracy 20% → 90%", "Handovers down 31%"],
+      },
+      {
         slug: "review-intelligence-pipeline",
         href: "/work/review-intelligence-pipeline",
         title: "Review Intelligence Pipeline",
