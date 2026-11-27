@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: "Andy Chang — Platform Product Manager",
   description:
     "Platform PM and operational efficiency leader. 10+ years building automation-first products from 0→1 through enterprise scale.",
+  icons: {
+    icon: "/favicon.png",
+  },
 };
 
 export default function RootLayout({
