@@ -12,6 +12,15 @@ export type WorkItem = {
 
 export const featuredWork: WorkItem[] = [
   {
+    slug: "shopify-ai-support-operations",
+    href: "/work/shopify-ai-support-operations",
+    image: "/images/portfolio/sc-logo.png",
+    alt: "Showcased Cards",
+    caption: "AI Support Operations Audit · Showcased Cards",
+    imageFit: "contain",
+    imageBg: "bg-neutral-50",
+  },
+  {
     slug: "omnicell-audit-platform",
     href: "/work/omnicell-audit-platform",
     image: "/images/portfolio/omnicell.png",
@@ -38,21 +47,12 @@ export const featuredWork: WorkItem[] = [
     imageFit: "cover",
     imageBg: "bg-neutral-100",
   },
-  {
-    slug: "harmonize-onboarding-automation",
-    href: "/work/harmonize-onboarding-automation",
-    image: "/images/portfolio/harmonize.png",
-    alt: "Harmonize",
-    caption: "Automating Employee Onboarding Workflows @ Harmonize",
-    imageFit: "contain",
-    imageBg: "bg-neutral-50",
-  },
 ];
 
 export const additionalCaseStudies = [
   { label: "LLM Workflow Automation", href: "/work/omnicell-llm-workflow-automation" },
   { label: "Auth Re-architecture", href: "/work/omnicell-auth-rearchitecture" },
-  { label: "AI Support Operations Audit — Showcased Cards", href: "/work/shopify-ai-support-operations" },
+  { label: "Onboarding Automation", href: "/work/harmonize-onboarding-automation" },
 ];
 
 export const sideProjects: WorkItem[] = [
@@ -73,24 +73,6 @@ export const sideProjects: WorkItem[] = [
     caption: "Review Intelligence Pipeline (2026)",
     imageFit: "cover",
     imageBg: "bg-neutral-950",
-  },
-  {
-    slug: "betnowly-social-betting",
-    href: "/work/betnowly-social-betting",
-    image: "/images/portfolio/betnowly.png",
-    alt: "BetNowly",
-    caption: "Social Betting Loop for Friends · BetNowly",
-    imageFit: "cover",
-    imageBg: "bg-neutral-900",
-  },
-  {
-    slug: "irving-city-attorney-platform",
-    href: "/work/irving-city-attorney-platform",
-    image: "/images/portfolio/irving-platform.webp",
-    alt: "City of Irving Legal Platform",
-    caption: "Government RFP Response — City of Irving · Application Exercise",
-    imageFit: "cover",
-    imageBg: "bg-[#1a2744]",
   },
 ];
 
