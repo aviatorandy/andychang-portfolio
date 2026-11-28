@@ -182,7 +182,6 @@ export const caseStudies: CaseStudy[] = [
       "25-min window tested before build",
     ],
     metricsLabel: "Results",
-    image: "/images/portfolio/omnicell.png",
   },
 ];
 

@@ -47,20 +47,12 @@ export const featuredWork: WorkItem[] = [
     imageFit: "contain",
     imageBg: "bg-neutral-50",
   },
-  {
-    slug: "shopify-ai-support-operations",
-    href: "/work/shopify-ai-support-operations",
-    image: "/images/portfolio/sc-logo.png",
-    alt: "AI Support Operations",
-    caption: "AI Support Operations Audit · Showcased Cards",
-    imageFit: "contain",
-    imageBg: "bg-white",
-  },
 ];
 
 export const additionalCaseStudies = [
   { label: "LLM Workflow Automation", href: "/work/omnicell-llm-workflow-automation" },
   { label: "Auth Re-architecture", href: "/work/omnicell-auth-rearchitecture" },
+  { label: "AI Support Operations Audit — Showcased Cards", href: "/work/shopify-ai-support-operations" },
 ];
 
 export const sideProjects: WorkItem[] = [
