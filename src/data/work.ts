@@ -91,6 +91,15 @@ export const sideProjects: WorkItem[] = [
     imageFit: "cover",
     imageBg: "bg-[#1a2744]",
   },
+  {
+    slug: "shopify-ai-support-operations",
+    href: "/work/shopify-ai-support-operations",
+    image: "/images/portfolio/omnicell.png",
+    alt: "AI Support Operations",
+    caption: "AI Support Operations Audit · Shopify Merchant",
+    imageFit: "cover",
+    imageBg: "bg-neutral-900",
+  },
 ];
 
 // ─── New grouped structure used by Work.tsx ───────────────────────────────────
