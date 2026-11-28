@@ -3,152 +3,182 @@
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Showcased Cards runs ~2,600 orders and ~475 support tickets per month with one AI agent (Gorgias) and one human. I audited the AI layer, built eval sets from real tickets, and fixed the gaps — measuring before building."
-    },
-    {
-      "type": "card-grid",
-      "items": [
-        {
-          "title": "~2,600 orders / mo",
-          "description": "Active Shopify store, 46% international shipments."
-        },
-        {
-          "title": "~475 tickets / mo",
-          "description": "AI agent + 1 human. No structured escalation rules at start."
-        },
-        {
-          "title": "79 shipping inquiries / mo",
-          "description": "Highest-volume category — worst AI accuracy before the engagement."
-        },
-        {
-          "title": "60 days of data",
-          "description": "Pulled request history before changing anything. Data drove every decision."
-        }
-      ]
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Shipping Accuracy: 20% → 90%"
-    },
-    {
-      "type": "paragraph",
-      "text": "Built a 20-case eval set from real tickets, ran the existing AI logic against it, rewrote the order-status skill, ran it again."
-    },
-    {
-      "type": "diagram",
-      "title": "Shipping Accuracy — Before vs. After",
-      "beforeLabel": "Before",
-      "afterLabel": "After",
-      "before": [
-        "4 / 20 test cases correct",
-        "No eval set existed — no visibility into failures"
-      ],
-      "after": [
-        "18 / 20 test cases correct",
-        "Rewritten skill, same eval set"
-      ]
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Escalation Rules: 31% Fewer Handovers"
-    },
-    {
-      "type": "paragraph",
-      "text": "Rules were too broad — the AI was escalating tickets it could handle. Rewrote escalation logic so only genuinely complex cases (fraud, payment disputes, unresolvable routing) reach the human. Validated against a 17-ticket replay set."
-    },
-    {
-      "type": "card-grid",
-      "items": [
-        {
-          "title": "31% fewer handovers",
-          "description": "Measured against 17-ticket replay after rewriting rules."
-        },
-        {
-          "title": "Hard stops preserved",
-          "description": "Fraud and payment disputes still route to human — no automation risk on high-stakes tickets."
-        },
-        {
-          "title": "Deterministic escalation",
-          "description": "Rules decide, not AI judgment. Predictable and auditable."
-        }
-      ]
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "Tested an Assumption Before Building"
-    },
-    {
-      "type": "callout",
-      "text": "Original plan: a self-service order-edit window. Assumption: most requests arrive fast enough to use it. Reality: 58% of requests arrived after 25 minutes. Median was 87 minutes. The data killed the original design."
-    },
-    {
-      "type": "diagram",
-      "title": "Order-Change Requests (118 requests, 60 days)",
-      "fields": [
-        "42% arrive within 25 min — self-service eligible",
-        "58% arrive after 25 min — self-service not viable",
-        "Median arrival: 87 minutes after order",
-        "~23 of 55 monthly tickets projected for deflection"
-      ],
-      "note": "Projected deflection — to be replaced with live data after 1–2 weeks in production."
-    },
-    {
-      "type": "paragraph",
-      "text": "Built a narrower skill instead: routes in-window customers to their order page, declines out-of-window requests with a clear return path, handles international orders correctly."
-    },
-    {
-      "type": "divider"
-    },
-    {
-      "type": "heading",
-      "level": 2,
-      "text": "36% of Tickets Were Noise"
-    },
-    {
-      "type": "paragraph",
-      "text": "An audit of 466 tickets found 170 required no reply — notifications, auto-confirmations, abandoned-cart emails. A separate pass found 17 of 21 open tickets had been sitting for 2+ months waiting on a customer reply that never came. Eight automation rules scoped to auto-tag 46% and auto-close 19% of ~500 monthly tickets."
-    },
-    {
-      "type": "divider"
+      "text": "Audited and improved the AI support layer for Showcased Cards — a Shopify merchant running ~2,600 orders and ~475 tickets per month with one Gorgias AI agent and one human. Built eval sets from real tickets, fixed the gaps, and tested assumptions before building — including one case where the data reversed the original plan."
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "Results"
+      "text": "Problem"
     },
     {
-      "type": "matrix",
-      "title": "What Changed and What It Produced",
-      "columns": ["Change", "Result", "Basis"],
-      "rows": [
+      "type": "bullet",
+      "text": "AI agent was giving incorrect shipping and tracking answers with no visibility into the failure rate."
+    },
+    {
+      "type": "bullet",
+      "text": "Escalation rules were too broad — simple tickets were reaching the human unnecessarily."
+    },
+    {
+      "type": "bullet",
+      "text": "No eval sets existed, so there was no way to measure AI performance or verify fixes."
+    },
+    {
+      "type": "bullet",
+      "text": "36% of tickets were noise — notifications and auto-emails that required no reply."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "My Role"
+    },
+    {
+      "type": "bullet",
+      "text": "Audited the full AI support layer: shipping skills, escalation rules, ticket queue composition."
+    },
+    {
+      "type": "bullet",
+      "text": "Built evaluation sets from real tickets before making any changes."
+    },
+    {
+      "type": "bullet",
+      "text": "Rewrote AI skills and escalation logic based on measured failures."
+    },
+    {
+      "type": "bullet",
+      "text": "Queried 60 days of support data to validate assumptions before building new features."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Approach"
+    },
+    {
+      "type": "bullet",
+      "text": "Measure first — built a 20-case eval set for shipping before rewriting anything."
+    },
+    {
+      "type": "bullet",
+      "text": "Separated confirmed results from projections throughout. Labeled which was which."
+    },
+    {
+      "type": "bullet",
+      "text": "Let data drive scope — pulled 60 days of order-change requests before writing the self-service feature."
+    },
+    {
+      "type": "bullet",
+      "text": "Fixed existing failures before adding new automation."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "What Was Fixed"
+    },
+    {
+      "type": "card-grid",
+      "items": [
         {
-          "cells": ["AI shipping logic rewrite", "Accuracy 20% → 90%", "Measured · 20-case eval"],
-          "highlighted": true
+          "title": "Shipping skill rewrite",
+          "description": "Built 20-case eval set, measured 20% accuracy, rewrote the skill, remeasured at 90%."
         },
         {
-          "cells": ["Escalation rule rewrite", "Handovers down 31%", "Measured · 17-ticket replay"],
-          "highlighted": true
+          "title": "Escalation rules",
+          "description": "Narrowed to fraud, payment disputes, and unresolvable routing. Simple tickets now handled by AI."
         },
         {
-          "cells": ["8 ticket automation rules", "Auto-tag 46%, auto-close 19%", "Projected · ticket audit"],
-          "highlighted": false
+          "title": "Order-change self-service",
+          "description": "Data showed 58% of requests arrive too late — built a narrower skill that serves the 42% who can self-serve."
         },
         {
-          "cells": ["Order-change skill", "~23 of 55 tickets deflected / mo", "Projected · 60-day data"],
-          "highlighted": false
+          "title": "Ticket noise audit",
+          "description": "170 of 466 tickets required no reply. Scoped 8 automation rules to auto-tag and auto-close the right types."
         }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Key Decisions"
+    },
+    {
+      "type": "decision",
+      "decision": "Eval before rewrite",
+      "tradeoff": "Build a test set before touching the skill vs. rewrite immediately.",
+      "outcome": "Confirmed the accuracy gap was large enough to be real, and had a way to verify the fix worked."
+    },
+    {
+      "type": "decision",
+      "decision": "Data before build",
+      "tradeoff": "Check 60 days of order-change requests before writing the self-service feature.",
+      "outcome": "Found 58% of requests arrived too late for a self-service window. Narrowed scope rather than building something that would fail most of the time."
+    },
+    {
+      "type": "decision",
+      "decision": "Rules over AI judgment for escalation",
+      "tradeoff": "Deterministic rules vs. letting the AI decide when to escalate.",
+      "outcome": "Predictable, auditable escalation. No risk of the AI making the wrong call on high-stakes tickets."
+    },
+    {
+      "type": "decision",
+      "decision": "Fix first, expand second",
+      "tradeoff": "Repair the failing AI layer before adding new automation.",
+      "outcome": "Shipping accuracy and escalation fixed before introducing the order-change skill or automation rules."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Results & Impact"
+    },
+    {
+      "type": "bullet",
+      "text": "Shipping accuracy: 20% → 90% (measured · 20-case eval set)."
+    },
+    {
+      "type": "bullet",
+      "text": "Handovers down 31% (measured · 17-ticket replay)."
+    },
+    {
+      "type": "bullet",
+      "text": "36% of tickets identified as noise — 8 rules scoped to auto-tag and auto-close."
+    },
+    {
+      "type": "bullet",
+      "text": "Order-change self-service projected to deflect ~23 of 55 monthly tickets — the ones where self-service actually works."
+    },
+    {
+      "type": "bullet",
+      "text": "One planned feature cancelled before build — data showed it would serve less than half its intended audience."
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Key Learnings"
+    },
+    {
+      "type": "bullet",
+      "text": "Most AI support failures are skill and rule problems, not model problems — eval sets surface them quickly."
+    },
+    {
+      "type": "bullet",
+      "text": "Small eval sets still find large gaps. 20 cases was enough to confirm an 80% failure rate."
+    },
+    {
+      "type": "bullet",
+      "text": "Measuring before building prevents wasted work — and occasionally kills the whole original plan."
+    },
+    {
+      "type": "diagram",
+      "title": "Before vs. After",
+      "before": [
+        "20% shipping accuracy — no eval set to diagnose",
+        "Broad escalation rules — simple tickets reaching human",
+        "36% of ticket queue was noise with no auto-close",
+        "Order-change feature designed on an untested assumption"
+      ],
+      "after": [
+        "90% shipping accuracy on same 20-case eval set",
+        "31% fewer handovers — deterministic rules, hard stops preserved",
+        "8 automation rules targeting noise tickets",
+        "Narrower self-service skill built only after data validated the use case"
       ]
     }
   ]
