@@ -170,7 +170,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     slug: "shopify-ai-support-operations",
-    company: "Consulting Engagement",
+    company: "Showcased Cards",
     title: "AI Support Operations Audit",
     role: "AI & Business Operations Consultant",
     description:

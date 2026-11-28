@@ -52,7 +52,7 @@ export const featuredWork: WorkItem[] = [
     href: "/work/shopify-ai-support-operations",
     image: "/images/portfolio/sc-logo.png",
     alt: "AI Support Operations",
-    caption: "AI Support Operations Audit · Shopify Merchant",
+    caption: "AI Support Operations Audit · Showcased Cards",
     imageFit: "contain",
     imageBg: "bg-white",
   },
