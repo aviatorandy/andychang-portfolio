@@ -47,6 +47,15 @@ export const featuredWork: WorkItem[] = [
     imageFit: "contain",
     imageBg: "bg-neutral-50",
   },
+  {
+    slug: "shopify-ai-support-operations",
+    href: "/work/shopify-ai-support-operations",
+    image: "/images/portfolio/sc-logo.png",
+    alt: "AI Support Operations",
+    caption: "AI Support Operations Audit · Shopify Merchant",
+    imageFit: "contain",
+    imageBg: "bg-white",
+  },
 ];
 
 export const additionalCaseStudies = [
@@ -90,15 +99,6 @@ export const sideProjects: WorkItem[] = [
     caption: "Government RFP Response — City of Irving · Application Exercise",
     imageFit: "cover",
     imageBg: "bg-[#1a2744]",
-  },
-  {
-    slug: "shopify-ai-support-operations",
-    href: "/work/shopify-ai-support-operations",
-    image: "/images/portfolio/omnicell.png",
-    alt: "AI Support Operations",
-    caption: "AI Support Operations Audit · Shopify Merchant",
-    imageFit: "cover",
-    imageBg: "bg-neutral-900",
   },
 ];
 
